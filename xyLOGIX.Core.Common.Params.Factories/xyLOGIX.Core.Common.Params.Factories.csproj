@@ -23,7 +23,7 @@
     <Prefer32Bit>false</Prefer32Bit>
     <SkipPostSharp>False</SkipPostSharp>
     <DocumentationFile>bin\x64\Debug\xyLOGIX.Core.Common.Params.Factories.xml</DocumentationFile>
-    <NoWarn>1591, 1587, 1580, 1584</NoWarn>
+    <NoWarn>CS1591;CS1587;CS1580;CS1584;IDE0051</NoWarn>
     <WarningLevel>0</WarningLevel>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
@@ -38,7 +38,7 @@
     <Prefer32Bit>false</Prefer32Bit>
     <SkipPostSharp>False</SkipPostSharp>
     <DocumentationFile>bin\x64\Release\xyLOGIX.Core.Common.Params.Factories.xml</DocumentationFile>
-    <NoWarn>1591, 1587, 1580, 1584</NoWarn>
+    <NoWarn>CS1591;CS1587;CS1580;CS1584;IDE0051</NoWarn>
     <WarningLevel>0</WarningLevel>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
@@ -53,7 +53,7 @@
     <Prefer32Bit>false</Prefer32Bit>
     <SkipPostSharp>False</SkipPostSharp>
     <DocumentationFile>bin\x86\Debug\xyLOGIX.Core.Common.Params.Factories.xml</DocumentationFile>
-    <NoWarn>1591, 1587, 1580, 1584</NoWarn>
+    <NoWarn>CS1591;CS1587;CS1580;CS1584;IDE0051</NoWarn>
     <WarningLevel>0</WarningLevel>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
@@ -68,7 +68,7 @@
     <Prefer32Bit>false</Prefer32Bit>
     <SkipPostSharp>False</SkipPostSharp>
     <DocumentationFile>bin\x86\Release\xyLOGIX.Core.Common.Params.Factories.xml</DocumentationFile>
-    <NoWarn>1591, 1587, 1580, 1584</NoWarn>
+    <NoWarn>CS1591;CS1587;CS1580;CS1584;IDE0051</NoWarn>
     <WarningLevel>0</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
